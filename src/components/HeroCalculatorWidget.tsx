@@ -14,6 +14,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 import { CalculatorPageSpec } from '../data/calculators';
+import { SITE_CONFIG } from '../data/siteConfig';
 import { calculateAttendance, formatPct } from '../utils/attendanceMath';
 import { trackEvent } from '../utils/analytics';
 import { LiveDonutGauge } from './LiveDonutGauge';
@@ -246,7 +247,7 @@ export const HeroCalculatorWidget: React.FC<{ spec: CalculatorPageSpec }> = ({ s
   };
 
   const handleShareCopy = async () => {
-    const text = `${spec.shortName}: ${formatPct(result.percentage)} (${derivedCounts.att}/${derivedCounts.tot}) — ${result.summaryText} | Check at https://attendancepulse.org${spec.slug}`;
+    const text = `${spec.shortName}: ${formatPct(result.percentage)} (${derivedCounts.att}/${derivedCounts.tot}) — ${result.summaryText} | Check at ${SITE_CONFIG.domain}${spec.slug}`;
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);

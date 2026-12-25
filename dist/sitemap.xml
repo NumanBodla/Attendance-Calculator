@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://attendancepulse.org/sitemap-pages.xml</loc>
+    <loc>https://www.attendancecalculators.online/sitemap-pages.xml</loc>
     <lastmod>2026-12-25</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://attendancepulse.org/sitemap-calculators.xml</loc>
+    <loc>https://www.attendancecalculators.online/sitemap-calculators.xml</loc>
     <lastmod>2026-12-25</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://attendancepulse.org/sitemap-blog.xml</loc>
+    <loc>https://www.attendancecalculators.online/sitemap-blog.xml</loc>
     <lastmod>2026-12-25</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://attendancepulse.org/sitemap-images.xml</loc>
+    <loc>https://www.attendancecalculators.online/sitemap-images.xml</loc>
     <lastmod>2026-12-25</lastmod>
   </sitemap>
 </sitemapindex>

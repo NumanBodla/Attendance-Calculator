@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 const ROOT = process.cwd();
 const DIST_DIR = path.join(ROOT, 'dist');
 const SSR_ENTRY = path.join(ROOT, 'dist-ssr', 'entry-server.js');
-const SITE_URL = process.env.SITE_URL || 'https://attendancepulse.org';
+const SITE_URL = (process.env.SITE_URL || 'https://www.attendancecalculators.online').replace(/\/+$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const CALCULATOR_SLUGS = [

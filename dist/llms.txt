@@ -2,28 +2,28 @@
 > Free, fast, mobile-first online attendance calculators for school students, college 75%-85% attendance tracking, safe bunk planning, university rules (Saveetha, SRM, VIT, KL, LPU), school registers, Excel/Google Sheets formulas, and HR/BPO payroll attendance.
 
 ## Core Calculators
-- [Attendance Calculator](https://attendancepulse.org/): Main interactive attendance percentage calculator with custom target thresholds.
-- [75% Attendance Calculator](https://attendancepulse.org/75-attendance-calculator/): Calculates exact consecutive classes needed to reach 75% or safe classes you can miss.
-- [Class Bunk Calculator](https://attendancepulse.org/bunk-calculator/): Interactive skip-class planner showing safe bunks remaining without dropping below target %.
-- [Monthly Attendance Calculator](https://attendancepulse.org/monthly-attendance-calculator/): Calendar-based daily attendance, half-day, and holiday tracker.
-- [Student & Class Register Calculator](https://attendancepulse.org/student-class-attendance-calculator/): Computes term percentage, Average No. on Roll, and Net Attendance Ratio (NAR).
+- [Attendance Calculator](https://www.attendancecalculators.online/): Main interactive attendance percentage calculator with custom target thresholds.
+- [75% Attendance Calculator](https://www.attendancecalculators.online/75-attendance-calculator/): Calculates exact consecutive classes needed to reach 75% or safe classes you can miss.
+- [Class Bunk Calculator](https://www.attendancecalculators.online/bunk-calculator/): Interactive skip-class planner showing safe bunks remaining without dropping below target %.
+- [Monthly Attendance Calculator](https://www.attendancecalculators.online/monthly-attendance-calculator/): Calendar-based daily attendance, half-day, and holiday tracker.
+- [Student & Class Register Calculator](https://www.attendancecalculators.online/student-class-attendance-calculator/): Computes term percentage, Average No. on Roll, and Net Attendance Ratio (NAR).
 
 ## University-Specific Calculators
-- [Saveetha Attendance Calculator](https://attendancepulse.org/saveetha-attendance-calculator/): Tailored to Saveetha University 80% attendance requirement and condonation rules.
-- [SRM Attendance Calculator](https://attendancepulse.org/srm-attendance-calculator/): Subject-wise 75% attendance margin calculator for SRMIST.
-- [VIT Attendance Calculator](https://attendancepulse.org/vit-attendance-calculator/): FFCS theory and lab attendance calculator for VIT Vellore & Chennai (75% rule).
-- [KL University Attendance Calculator](https://attendancepulse.org/kl-university-attendance-calculator/): L-T-P-S and 85% threshold calculator for KL University.
-- [LPU Attendance Calculator](https://attendancepulse.org/lpu-attendance-calculator/): UMS 75% attendance and Duty Leave impact calculator.
-- [All University Rules Hub](https://attendancepulse.org/university-attendance-calculators/): Presets and policies for VTU, JNTUH, Anna University, AKTU, DU, Amity, and TS SBTET.
+- [Saveetha Attendance Calculator](https://www.attendancecalculators.online/saveetha-attendance-calculator/): Tailored to Saveetha University 80% attendance requirement and condonation rules.
+- [SRM Attendance Calculator](https://www.attendancecalculators.online/srm-attendance-calculator/): Subject-wise 75% attendance margin calculator for SRMIST.
+- [VIT Attendance Calculator](https://www.attendancecalculators.online/vit-attendance-calculator/): FFCS theory and lab attendance calculator for VIT Vellore & Chennai (75% rule).
+- [KL University Attendance Calculator](https://www.attendancecalculators.online/kl-university-attendance-calculator/): L-T-P-S and 85% threshold calculator for KL University.
+- [LPU Attendance Calculator](https://www.attendancecalculators.online/lpu-attendance-calculator/): UMS 75% attendance and Duty Leave impact calculator.
+- [All University Rules Hub](https://www.attendancecalculators.online/university-attendance-calculators/): Presets and policies for VTU, JNTUH, Anna University, AKTU, DU, Amity, and TS SBTET.
 
 ## Excel, HR & Formula Tools
-- [Excel & Google Sheets Attendance Formula Generator](https://attendancepulse.org/excel-attendance-calculator/): Copyable COUNTIF, half-day (0.5), and overtime formulas plus downloadable .csv template.
-- [HR, Payroll & BPO Shrinkage Calculator](https://attendancepulse.org/employee-hr-attendance-calculator/): 21st-to-20th payroll cycle, salary proration, biometric overtime, and BPO shrinkage % calculator.
-- [Attendance Percentage Formula Guide](https://attendancepulse.org/attendance-percentage-formula/): Mathematical formulas, worked examples, and SQL/PHP/Java code snippets.
-- [Attendance Percentage Kaise Nikale](https://attendancepulse.org/attendance-percentage-kaise-nikale/): Bilingual Hinglish/English attendance calculator and guide.
+- [Excel & Google Sheets Attendance Formula Generator](https://www.attendancecalculators.online/excel-attendance-calculator/): Copyable COUNTIF, half-day (0.5), and overtime formulas plus downloadable .csv template.
+- [HR, Payroll & BPO Shrinkage Calculator](https://www.attendancecalculators.online/employee-hr-attendance-calculator/): 21st-to-20th payroll cycle, salary proration, biometric overtime, and BPO shrinkage % calculator.
+- [Attendance Percentage Formula Guide](https://www.attendancecalculators.online/attendance-percentage-formula/): Mathematical formulas, worked examples, and SQL/PHP/Java code snippets.
+- [Attendance Percentage Kaise Nikale](https://www.attendancecalculators.online/attendance-percentage-kaise-nikale/): Bilingual Hinglish/English attendance calculator and guide.
 
 ## Key Guides & Sitemaps
-- [Blog Guides Hub](https://attendancepulse.org/blog/): 22+ in-depth attendance guides covering 75% rules, university policies, Excel, and HR.
-- [Formula Methodology](https://attendancepulse.org/methodology/): Exact rounding logic (ceil for required classes, floor for safe bunks).
-- [Write For Us](https://attendancepulse.org/write-for-us/): Guest contributor guidelines (editorial email: mnumanbodla786@gmail.com).
-- [HTML Sitemap](https://attendancepulse.org/sitemap/) | [XML Sitemap](https://attendancepulse.org/sitemap.xml)
+- [Blog Guides Hub](https://www.attendancecalculators.online/blog/): 22+ in-depth attendance guides covering 75% rules, university policies, Excel, and HR.
+- [Formula Methodology](https://www.attendancecalculators.online/methodology/): Exact rounding logic (ceil for required classes, floor for safe bunks).
+- [Write For Us](https://www.attendancecalculators.online/write-for-us/): Guest contributor guidelines (editorial email: mnumanbodla786@gmail.com).
+- [HTML Sitemap](https://www.attendancecalculators.online/sitemap/) | [XML Sitemap](https://www.attendancecalculators.online/sitemap.xml)

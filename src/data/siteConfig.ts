@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
   brandName: 'AttendancePulse',
-  domain: 'https://attendancepulse.org',
+  domain: 'https://www.attendancecalculators.online',
   editorialEmail: 'mnumanbodla786@gmail.com',
   authorName: 'Numan Academic & Data Editorial Team',
   lastUpdated: '2026-12-21',

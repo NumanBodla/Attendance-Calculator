@@ -50,11 +50,35 @@ for (const file of files) {
     console.error(`[FAIL] ${rel}: expected 1 GTM-KKDN2Z54 tag, found ${gtmCount}`);
     errors++;
   }
+
+  if (html.includes('attendancepulse.org') || html.includes('example.com')) {
+    console.error(`[FAIL] ${rel}: contains old placeholder domain`);
+    errors++;
+  }
 }
 
 const homeHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8');
 if (!homeHtml.includes('cT_cB1QjXjJpXgEf9fWTtWe1LuS_2SrmOM5jdPVs02I')) {
   console.error('[FAIL] Homepage index.html missing google-site-verification meta tag');
+  errors++;
+}
+
+// Verify real production domain across sitemaps, robots.txt, llms.txt, and canonical HTML
+const REAL_DOMAIN = 'https://www.attendancecalculators.online';
+for (const xmlFile of ['sitemap.xml', 'sitemap-pages.xml', 'sitemap-calculators.xml', 'sitemap-blog.xml', 'sitemap-images.xml', 'llms.txt', 'llms-full.txt', 'robots.txt']) {
+  const txt = fs.readFileSync(path.join(DIST, xmlFile), 'utf-8');
+  if (!txt.includes(REAL_DOMAIN)) {
+    console.error(`[FAIL] ${xmlFile} missing real domain ${REAL_DOMAIN}`);
+    errors++;
+  }
+  if (txt.includes('attendancepulse.org') || txt.includes('example.com')) {
+    console.error(`[FAIL] ${xmlFile} still contains old placeholder domain`);
+    errors++;
+  }
+}
+
+if (!homeHtml.includes(`href="${REAL_DOMAIN}/"`)) {
+  console.error(`[FAIL] Homepage canonical does not use ${REAL_DOMAIN}/`);
   errors++;
 }
 
