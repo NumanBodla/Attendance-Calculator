@@ -24,7 +24,7 @@
     <rect x="358" y="182" width="62" height="44" rx="10" fill="#ECFDF5" stroke="#10B981"/><text x="389" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14" fill="#0B5D51">88%</text>
     <rect x="70" y="250" width="350" height="72" rx="14" fill="#FAF9F5" stroke="#E2E8F0"/>
     <text x="90" y="280" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="14" fill="#132A26">Half-Day &amp; Weekly-Off Formula Ready</text>
-    <text x="90" y="302" font-family="JetBrains Mono, monospace" font-weight="500" font-size="12" fill="#059669">0.5×H + 1×P ÷ COUNTA(<>WO)</text>
+    <text x="90" y="302" font-family="JetBrains Mono, monospace" font-weight="500" font-size="12" fill="#059669">0.5×H + 1×P ÷ COUNTA(&lt;&gt;WO)</text>
     <!-- Biometric Payroll Clock Card -->
     <rect x="470" y="72" width="245" height="256" rx="24" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2"/>
     <circle cx="592" cy="166" r="56" fill="#FFF7ED" stroke="#E85D3F" stroke-width="6"/>

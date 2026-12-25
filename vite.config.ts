@@ -14,7 +14,14 @@ export default defineConfig({
             if (id.includes('react-router')) return 'router';
             return 'vendor';
           }
-          if (id.includes('src/data/blogs.ts')) return 'blog-data';
+          if (
+            id.includes('src/data/blogs.ts') ||
+            id.includes('src/data/blogExpansionsPart1.ts') ||
+            id.includes('src/data/blogExpansionsPart2.ts') ||
+            id.includes('src/data/blogKeywordDeepDive.ts')
+          ) {
+            return 'blog-data';
+          }
         },
       },
     },

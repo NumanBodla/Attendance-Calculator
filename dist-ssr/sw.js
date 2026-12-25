@@ -1,5 +1,5 @@
-const CACHE_NAME = 'attendance-pulse-v1';
-const OFFLINE_URLS = ['/', '/75-attendance-calculator/', '/bunk-calculator/', '/manifest.webmanifest', '/favicon.svg'];
+const CACHE_NAME = 'attendance-pulse-v2';
+const OFFLINE_URLS = ['/', '/75-attendance-calculator/', '/bunk-calculator/', '/manifest.webmanifest', '/favicon.svg', '/favicon.ico'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -19,6 +19,9 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const reqUrl = new URL(event.request.url);
+  if (reqUrl.origin !== self.location.origin) return;
+
   event.respondWith(
     fetch(event.request)
       .then((response) => {
@@ -28,6 +31,11 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('/')))
+      .catch(() => {
+        if (event.request.mode === 'navigate') {
+          return caches.match(event.request).then((cached) => cached || caches.match('/'));
+        }
+        return caches.match(event.request);
+      })
   );
 });

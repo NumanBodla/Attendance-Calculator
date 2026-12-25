@@ -2,7 +2,7 @@ import React from 'react';
 import { AttendanceStatus } from '../utils/attendanceMath';
 
 interface LiveDonutGaugeProps {
-  percentage: number;
+  percentage: number | null;
   target: number;
   status: AttendanceStatus;
   label?: string;
@@ -14,7 +14,8 @@ export const LiveDonutGauge: React.FC<LiveDonutGaugeProps> = ({
   status,
   label = 'Current Attendance',
 }) => {
-  const clamped = Math.max(0, Math.min(100, Number.isFinite(percentage) ? percentage : 0));
+  const hasValue = percentage !== null && Number.isFinite(percentage);
+  const clamped = hasValue ? Math.max(0, Math.min(100, percentage)) : 0;
   const radius = 58;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference - (clamped / 100) * circumference;
@@ -30,7 +31,13 @@ export const LiveDonutGauge: React.FC<LiveDonutGaugeProps> = ({
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6 }}>
-      <svg width="146" height="146" viewBox="0 0 146 146" role="img" aria-label={`${label}: ${clamped.toFixed(1)}%`}>
+      <svg
+        width="146"
+        height="146"
+        viewBox="0 0 146 146"
+        role="img"
+        aria-label={`${label}: ${hasValue ? `${clamped.toFixed(1)}%` : 'Invalid or awaiting input'}`}
+      >
         <circle cx="73" cy="73" r={radius} fill="none" stroke="#E2ECE8" strokeWidth="14" />
         <circle
           cx="73"
@@ -52,9 +59,9 @@ export const LiveDonutGauge: React.FC<LiveDonutGaugeProps> = ({
           fontFamily="Outfit, sans-serif"
           fontWeight="800"
           fontSize="26"
-          fill="#132A26"
+          fill={hasValue ? '#132A26' : '#64748B'}
         >
-          {clamped.toFixed(1)}%
+          {hasValue ? `${clamped.toFixed(1)}%` : '—'}
         </text>
         <text
           x="73"

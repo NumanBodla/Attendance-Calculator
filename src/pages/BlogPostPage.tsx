@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Calculator, ChevronDown, PenLine } from 'lucide-react';
-import { BLOG_MAP, BlogPostSpec } from '../data/blogs';
+import { BlogPostSpec } from '../data/blogs';
+import { BLOG_META_MAP } from '../data/blogMeta';
 import { CALCULATOR_MAP } from '../data/calculators';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { calculateAttendance, formatPct } from '../utils/attendanceMath';
@@ -15,8 +16,14 @@ export function buildBlogJsonLd(post: BlogPostSpec): Record<string, unknown>[] {
       '@type': 'BlogPosting',
       headline: post.title,
       image: `${SITE_CONFIG.domain}${post.featuredImage}`,
-      author: { '@type': 'Organization', name: SITE_CONFIG.authorName },
-      publisher: { '@type': 'Organization', name: SITE_CONFIG.brandName },
+      author: {
+        '@type': 'Person',
+        '@id': `${SITE_CONFIG.domain}/#founder`,
+        name: SITE_CONFIG.authorName,
+        jobTitle: SITE_CONFIG.authorRole,
+        url: `${SITE_CONFIG.domain}/about/`,
+      },
+      publisher: { '@id': `${SITE_CONFIG.domain}/#organization` },
       datePublished: post.datePublished,
       dateModified: post.dateModified,
       mainEntityOfPage: fullUrl,
@@ -51,11 +58,12 @@ export const BlogPostPage: React.FC<{ post: BlogPostSpec }> = ({ post }) => {
     title: post.metaTitle,
     description: post.metaDescription,
     canonicalPath: post.slug,
+    ogType: 'article',
     jsonLdGraph,
   });
 
   const matchingCalc = CALCULATOR_MAP[post.targetCalculatorSlug];
-  const siblingItems = post.siblingBlogs.map((s) => BLOG_MAP[s]).filter(Boolean);
+  const siblingItems = post.siblingBlogs.map((s) => BLOG_META_MAP[s]).filter(Boolean);
 
   return (
     <main>
@@ -82,7 +90,9 @@ export const BlogPostPage: React.FC<{ post: BlogPostSpec }> = ({ post }) => {
               <span className="section-eyebrow coral">{post.category}</span>
               <h1>{post.title}</h1>
               <div className="eeat-bar">
-                <span className="eeat-pill">Reviewed by {SITE_CONFIG.authorName}</span>
+                <span className="eeat-pill">
+                  By <Link to="/about/" style={{ fontWeight: 700, textDecoration: 'none' }}>{SITE_CONFIG.authorName}</Link>
+                </span>
                 <span className="eeat-pill">Updated: {post.dateModified}</span>
                 <span className="eeat-pill">{post.readTime}</span>
               </div>
@@ -245,6 +255,21 @@ export const BlogPostPage: React.FC<{ post: BlogPostSpec }> = ({ post }) => {
                 </details>
               ))}
             </div>
+          </section>
+
+          {/* Author Bio Box */}
+          <section className="ui-card" style={{ marginBottom: 24, display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 14 }}>
+            <div>
+              <span className="section-eyebrow">Author &amp; Verification</span>
+              <h3 style={{ margin: '2px 0 4px' }}>{SITE_CONFIG.authorName} — {SITE_CONFIG.authorRole}</h3>
+              <p style={{ margin: 0, color: 'var(--text-body)', fontSize: '0.94rem', maxWidth: 680 }}>
+                Founder of AttendancePulse. All attendance percentages, rounding formulas (Math.ceil / Math.floor),
+                CBSE/AICTE policies, and university handbooks are cross-checked before publication.
+              </p>
+            </div>
+            <Link to="/methodology/" className="btn btn-outline btn-sm">
+              Editorial Methodology →
+            </Link>
           </section>
 
           {/* Internal Links: Matching Calculator + 2 Sibling Blogs + Write For Us */}

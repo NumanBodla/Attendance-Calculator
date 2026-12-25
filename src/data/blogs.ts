@@ -54,7 +54,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/how-to-calculate-attendance-percentage/',
     title: 'How to Calculate Attendance Percentage: Complete Guide + Formula',
     category: 'Attendance Rules',
-    metaTitle: 'How to Calculate Attendance Percentage: Formula, Examples & Calculator',
+    metaTitle: 'How to Calculate Attendance Percentage (+ Formula Guide)',
     metaDescription:
       'Step-by-step guide on how to calculate attendance percentage for school, college, and office registers with worked examples and live online calculator.',
     primaryKeyword: 'how to calculate attendance percentage',
@@ -169,7 +169,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/how-many-classes-can-i-bunk/',
     title: 'How Many Classes Can I Bunk Safely? (With 75% & 80% Formulas)',
     category: 'Attendance Rules',
-    metaTitle: 'How Many Classes Can I Bunk Safely? (75% & 80% Safe Bunk Guide)',
+    metaTitle: 'How Many Classes Can I Bunk Safely? (75% & 80% Rules)',
     metaDescription:
       'Learn the exact safe bunk formula for 75% and 80% attendance rules, weekly skip budgeting, and theory vs lab credit warnings.',
     primaryKeyword: 'class bunk calculator',
@@ -217,7 +217,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/below-75-attendance-consequences-condonation/',
     title: 'What Happens If Attendance Is Below 75%? Condonation & Medical Rules',
     category: 'Attendance Rules',
-    metaTitle: 'Below 75% Attendance? Detention Rules, Medical Condonation & OD Guide',
+    metaTitle: 'Below 75% Attendance? Condonation, Medical & Detention',
     metaDescription:
       'Understand what happens if college or school attendance falls below 75%: 65%–74% medical condonation, detention thresholds, and OD recovery.',
     primaryKeyword: '75 attendance rule',
@@ -265,7 +265,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/cumulative-attendance-meaning-formula/',
     title: 'What Is Cumulative Attendance? Meaning, Formula & Examples',
     category: 'Attendance Rules',
-    metaTitle: 'What Is Cumulative Attendance? Meaning, Formula & Worked Examples',
+    metaTitle: 'What Is Cumulative Attendance? Meaning & Formula Guide',
     metaDescription:
       'Learn what cumulative attendance means, why averaging subject percentages is wrong, and how to calculate cumulative attendance across a semester.',
     primaryKeyword: 'cumulative attendance meaning',
@@ -313,9 +313,9 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/attendance-percentage-kaise-nikale/',
     title: 'Attendance Percentage Kaise Nikale? (Step-by-Step Guide)',
     category: 'Attendance Rules',
-    metaTitle: 'Attendance Percentage Kaise Nikale? — Easy Step-by-Step Guide & Formula',
+    metaTitle: 'Attendance Percentage Kaise Nikale? Step-by-Step Guide',
     metaDescription:
-      'Attendance percentage kaise nikale? Jaaniye sabse aasaan formula, 75% rule, mobile trick aur free Hinglish attendance calculator.',
+      'Attendance percentage kaise nikale? Jaaniye sabse aasaan formula, 75% rule, mobile trick aur Hinglish step-by-step examples.',
     primaryKeyword: 'attendance percentage kaise nikale',
     secondaryKeywords: ['75 percent attendance kaise nikale', 'attendance kaise nikalte hain'],
     readTime: '5 min read',
@@ -360,7 +360,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/saveetha-university-attendance-rules/',
     title: 'Saveetha University Attendance Rules & 80% Calculation Guide',
     category: 'University Guides',
-    metaTitle: 'Saveetha University Attendance Rules: 80% Rule, Slot Math & Condonation',
+    metaTitle: 'Saveetha University Attendance Rules: 80% Slot Guide',
     metaDescription:
       'Complete guide to Saveetha University (SIMATS/SEC) 80% attendance rule, 75%–79% condonation fee/medical process, and slot calculation.',
     primaryKeyword: 'saveetha attendance calculator',
@@ -407,7 +407,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/srm-attendance-policy-calculation-guide/',
     title: 'SRM University Attendance Policy: 75% Margin & Detained Rules',
     category: 'University Guides',
-    metaTitle: 'SRM University Attendance Policy — 75% Margin, Lab + Theory & Detained Rules',
+    metaTitle: 'SRM University Attendance Policy: 75% Margin & Rules',
     metaDescription:
       'How SRMIST calculates per-subject 75% attendance margin on Academia, combined lab+theory rules, and medical condonation steps.',
     primaryKeyword: 'srm attendance calculator',
@@ -417,7 +417,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     dateModified: '2026-12-21',
     targetCalculatorSlug: '/srm-attendance-calculator/',
     targetCalculatorAnchor: 'open the SRM subject-wise margin calculator',
-    siblingBlogs: ['/blog/saveetha-university-attendance-rules/', '/blog/vit-ffcs-attendance-calculation-guide/'],
+    siblingBlogs: ['/blog/saveetha-university-attendance-rules/', '/blog/lpu-attendance-ums-duty-leave-guide/'],
     featuredImage: '/illustrations/university-attendance-calculator-illustration.svg',
     featuredImageAlt: 'SRM subject checklist cards with green margin indicators',
     blufSummary:
@@ -454,7 +454,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/vit-ffcs-attendance-calculation-guide/',
     title: 'VIT FFCS Attendance Guide: Theory vs Lab & 75% Policy',
     category: 'University Guides',
-    metaTitle: 'VIT FFCS Attendance Guide: Theory vs 2-Hr Lab, CAT/FAT & 9-CGPA Note',
+    metaTitle: 'VIT FFCS Attendance Guide: Theory vs Lab & 75% Policy',
     metaDescription:
       'Master VIT Vellore & Chennai FFCS attendance calculation: Theory vs Lab weightage, CAT-1/CAT-2/FAT debar cutoffs, and VTOP forecast tips.',
     primaryKeyword: 'vit attendance calculator',
@@ -501,7 +501,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/kl-university-85-attendance-rule-guide/',
     title: 'KL University 85% Attendance Rule, L-T-P-S & Biometric Guide',
     category: 'University Guides',
-    metaTitle: 'KL University 85% Attendance Rule, L-T-P-S Weightage & Biometric Guide',
+    metaTitle: 'KL University 85% Attendance Rule & L-T-P-S Guide',
     metaDescription:
       'Everything KLU students need to know about the 85% attendance rule, 75%–84% condonation band, L-T-P-S components, and ERP biometric sync.',
     primaryKeyword: 'kl attendance calculator',
@@ -511,7 +511,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     dateModified: '2026-12-21',
     targetCalculatorSlug: '/kl-university-attendance-calculator/',
     targetCalculatorAnchor: 'use the KL University 85% L-T-P-S calculator',
-    siblingBlogs: ['/blog/vit-ffcs-attendance-calculation-guide/', '/blog/vtu-jntuh-anna-aktu-attendance-rules/'],
+    siblingBlogs: ['/blog/vit-ffcs-attendance-calculation-guide/', '/blog/lpu-attendance-ums-duty-leave-guide/'],
     featuredImage: '/illustrations/university-attendance-calculator-illustration.svg',
     featuredImageAlt: 'Biometric scanner syncing with 85 percent L-T-P-S dashboard',
     blufSummary:
@@ -548,9 +548,9 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/lpu-attendance-ums-duty-leave-guide/',
     title: 'LPU Attendance Rules: 75% UMS Calculation & Duty Leave',
     category: 'University Guides',
-    metaTitle: 'LPU Attendance Rules: 75% UMS Aggregate, Duty Leave & Bonus Marks',
+    metaTitle: 'LPU Attendance Rules: 75% UMS, Duty Leave & Bonus',
     metaDescription:
-      'Guide to LPU UMS 75% attendance calculation, Duty Leave (DL) approvals, Medical Leave rules, and bonus mark slabs.',
+      'Complete guide to LPU UMS 75% attendance calculation, Duty Leave (DL) approvals, Medical Leave rules, and bonus mark slabs for students.',
     primaryKeyword: 'lpu attendance calculator',
     secondaryKeywords: ['how to calculate attendance percentage in lpu', 'lpu duty leave'],
     readTime: '5 min read',
@@ -594,7 +594,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/vtu-jntuh-anna-aktu-attendance-rules/',
     title: 'VTU, JNTUH, Anna University & AKTU Attendance Rules Compared',
     category: 'University Guides',
-    metaTitle: 'VTU, JNTUH, Anna University, AKTU & TS SBTET Attendance Rules Compared',
+    metaTitle: 'VTU, JNTUH, Anna Univ & AKTU Attendance Rules Compared',
     metaDescription:
       'Side-by-side comparison of attendance requirements, condonation limits, and detention rules across VTU, JNTUH, Anna University, AKTU, DU, and TS SBTET.',
     primaryKeyword: 'how attendance is calculated in jntu',
@@ -604,7 +604,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     dateModified: '2026-12-21',
     targetCalculatorSlug: '/university-attendance-calculators/',
     targetCalculatorAnchor: 'use the All-University Preset Calculator Hub',
-    siblingBlogs: ['/blog/kl-university-85-attendance-rule-guide/', '/blog/below-75-attendance-consequences-condonation/'],
+    siblingBlogs: ['/blog/kl-university-85-attendance-rule-guide/', '/blog/lpu-attendance-ums-duty-leave-guide/'],
     featuredImage: '/illustrations/university-attendance-calculator-illustration.svg',
     featuredImageAlt: 'Four-university attendance comparison cards with engineering gears',
     blufSummary:
@@ -636,7 +636,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/how-to-calculate-attendance-in-excel/',
     title: 'How to Calculate Attendance in Excel Automatically (Formulas + Sheet)',
     category: 'Excel & Tech',
-    metaTitle: 'How to Calculate Attendance in Excel Automatically (COUNTIF + Template)',
+    metaTitle: 'How to Calculate Attendance in Excel (COUNTIF Guide)',
     metaDescription:
       'Learn how to calculate attendance percentage in Excel using COUNTIF, automatic red/green status flags, and download a clean register template.',
     primaryKeyword: 'how to calculate attendance in excel',
@@ -683,9 +683,9 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/half-day-leave-attendance-formula-excel/',
     title: 'How to Calculate Half-Day & Leave Attendance in Excel',
     category: 'Excel & Tech',
-    metaTitle: 'Half-Day & Leave Attendance Formula in Excel (0.5 Weight + Holidays)',
+    metaTitle: 'Half-Day & Leave Attendance Formula in Excel (0.5)',
     metaDescription:
-      'Calculate half-day (0.5) attendance, paid leave vs LOP, and exclude weekly offs in Excel using COUNTIF formulas.',
+      'Step-by-step guide to calculating half-day (0.5) attendance, paid leaves vs LOP, and weekly off exclusions in Excel using COUNTIF formulas.',
     primaryKeyword: 'how to calculate half day attendance in excel',
     secondaryKeywords: ['attendance leave in excel', 'half day formula excel'],
     readTime: '5 min read',
@@ -725,7 +725,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/google-sheets-attendance-percentage-formula/',
     title: 'Google Sheets Attendance Percentage Formula & Tracker Guide',
     category: 'Excel & Tech',
-    metaTitle: 'Google Sheets Attendance Formula — Checkboxes, COUNTIF & Sparklines',
+    metaTitle: 'Google Sheets Attendance Formula & Checkbox Guide',
     metaDescription:
       'Build an interactive Google Sheets attendance tracker using checkboxes, COUNTIF(range, TRUE), and inline SPARKLINE progress bars.',
     primaryKeyword: 'attendance percentage formula in google sheets',
@@ -766,7 +766,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/time-attendance-overtime-excel-formula/',
     title: 'How to Calculate Time Attendance & Overtime in Excel',
     category: 'Excel & Tech',
-    metaTitle: 'How to Calculate Time Difference & Overtime in Excel Attendance Sheets',
+    metaTitle: 'Time Difference & Overtime Attendance Formula in Excel',
     metaDescription:
       'Exact Excel formulas for biometric clock-in/clock-out duration, 24-hour night-shift MOD rollover, and daily overtime hours.',
     primaryKeyword: 'how to calculate time difference in excel for attendance',
@@ -807,7 +807,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/calculate-attendance-percentage-sql-php-java/',
     title: 'How to Calculate Attendance Percentage in SQL, PHP & Java (Code Guide)',
     category: 'Excel & Tech',
-    metaTitle: 'Calculate Attendance Percentage in SQL, PHP & Java (Production Snippets)',
+    metaTitle: 'Attendance Percentage in SQL, PHP & Java (Code Guide)',
     metaDescription:
       'Copy-ready SQL GROUP BY queries, PHP PDO helpers, and Java methods to compute student and employee attendance percentages without integer-division bugs.',
     primaryKeyword: 'attendance percentage in sql',
@@ -853,7 +853,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/cbse-icse-class-10-12-attendance-rules/',
     title: 'CBSE & ICSE Class 10 & 12 Attendance Rules (Registration Cutoff Guide)',
     category: 'School & Teachers',
-    metaTitle: 'CBSE & ICSE Class 10 & 12 Attendance Rules — 75% Board Cutoff & Exemptions',
+    metaTitle: 'CBSE & ICSE Class 10 & 12 Attendance Rules (75% Cutoff)',
     metaDescription:
       'Complete guide to CBSE and ICSE 75% attendance rules for Class 10 and Class 12 board exams, cutoff dates, and medical exemption requests.',
     primaryKeyword: 'attendance required in class 12',
@@ -863,7 +863,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     dateModified: '2026-12-21',
     targetCalculatorSlug: '/75-attendance-calculator/',
     targetCalculatorAnchor: 'check board exam eligibility in the 75% calculator',
-    siblingBlogs: ['/blog/teacher-guide-average-monthly-attendance-register/', '/blog/75-attendance-means-how-many-days/'],
+    siblingBlogs: ['/blog/teacher-guide-average-monthly-attendance-register/', '/blog/attendance-percentage-kaise-nikale/'],
     featuredImage: '/illustrations/attendance-calculator-use-cases-illustration.svg',
     featuredImageAlt: 'High school student backpack and CBSE board exam admit card checklist',
     blufSummary:
@@ -893,7 +893,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/teacher-guide-average-monthly-attendance-register/',
     title: 'How Teachers Calculate Average Monthly Attendance in School Registers',
     category: 'School & Teachers',
-    metaTitle: 'How Teachers Calculate Average Monthly Attendance & Average No. on Roll',
+    metaTitle: 'Average Monthly Attendance & Average No. on Roll Guide',
     metaDescription:
       'Step-by-step teacher handbook for calculating Average Daily Attendance, Average Number on Roll, and Shaala Siddhi annual class percentages.',
     primaryKeyword: 'average attendance of students',
@@ -936,7 +936,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/net-attendance-ratio-class-10-formula/',
     title: 'What Is Net Attendance Ratio (Class 10) & How Is It Calculated?',
     category: 'School & Teachers',
-    metaTitle: 'Net Attendance Ratio Class 10: Definition, Age Group & NCERT Formula',
+    metaTitle: 'Net Attendance Ratio Class 10: Definition & NCERT Math',
     metaDescription:
       'NCERT Class 10 Economics answer guide: What is Net Attendance Ratio (NAR), which 14–15 age group is included, and how to calculate NAR.',
     primaryKeyword: 'net attendance ratio class 10',
@@ -946,7 +946,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     dateModified: '2026-12-21',
     targetCalculatorSlug: '/student-class-attendance-calculator/',
     targetCalculatorAnchor: 'compute Net Attendance Ratio in our Student & Class calculator',
-    siblingBlogs: ['/blog/teacher-guide-average-monthly-attendance-register/', '/blog/cbse-icse-class-10-12-attendance-rules/'],
+    siblingBlogs: ['/blog/teacher-guide-average-monthly-attendance-register/', '/blog/attendance-percentage-kaise-nikale/'],
     featuredImage: '/illustrations/blog-guide-illustration.svg',
     featuredImageAlt: 'Educational infographic showing 14-15 years school age cohort',
     blufSummary:
@@ -976,7 +976,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/why-attendance-calculated-21-to-20-payroll/',
     title: 'Why Attendance Is Calculated 21st to 20th in Companies (+ Salary Math)',
     category: 'HR & Payroll',
-    metaTitle: 'Why Attendance Is Calculated 21st to 20th in Companies (+ Salary Proration)',
+    metaTitle: 'Why Attendance Is Calculated 21st to 20th in Companies',
     metaDescription:
       'Learn why HR teams use the 21st-to-20th payroll attendance cutoff cycle, how salary proration works, and how to handle 28-day overtime.',
     primaryKeyword: 'why attendance is calculated 21-20 in companies',
@@ -1016,7 +1016,7 @@ const BASE_BLOG_POSTS: BlogPostSpec[] = [
     slug: '/blog/bpo-attendance-shrinkage-biometric-guide/',
     title: 'How to Calculate BPO Attendance Shrinkage % & Biometric Late Marks',
     category: 'HR & Payroll',
-    metaTitle: 'How to Calculate BPO Attendance Shrinkage % & Biometric Late Marks',
+    metaTitle: 'BPO Attendance Shrinkage % & Biometric Late Marks Guide',
     metaDescription:
       'Complete BPO workforce management guide: internal vs external shrinkage formulas, unplanned absenteeism %, biometric late-mark slabs, and attendance bonus.',
     primaryKeyword: 'how to calculate attendance shrinkage percentage',

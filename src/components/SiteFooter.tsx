@@ -127,8 +127,7 @@ export const SiteFooter: React.FC = () => {
 
         <div className="footer-bottom">
           <span>
-            &copy; {new Date().getFullYear()} {SITE_CONFIG.brandName}. All calculations run 100%
-            privately in your browser.
+            {`© ${new Date().getFullYear()} ${SITE_CONFIG.brandName}. All calculations run 100% privately in your browser.`}
           </span>
           <span style={{ fontWeight: 700, color: '#FEF3C7' }}>
             Made with ❤️ by Numan

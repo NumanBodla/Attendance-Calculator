@@ -1,5 +1,5 @@
-# AttendancePulse
-> Free, fast, mobile-first online attendance calculators for school students, college 75%-85% attendance tracking, safe bunk planning, university rules (Saveetha, SRM, VIT, KL, LPU), school registers, Excel/Google Sheets formulas, and HR/BPO payroll attendance.
+# AttendancePulse (https://www.attendancecalculators.online)
+> Free, fast, mobile-first online attendance calculators operated by Numan Shah for school students, college 75%-85% attendance tracking, safe bunk planning, university rules (Saveetha, SRM, VIT, KL, LPU), school registers, Excel/Google Sheets formulas, and HR/BPO payroll attendance.
 
 ## Core Calculators
 - [Attendance Calculator](https://www.attendancecalculators.online/): Main interactive attendance percentage calculator with custom target thresholds.
@@ -22,8 +22,10 @@
 - [Attendance Percentage Formula Guide](https://www.attendancecalculators.online/attendance-percentage-formula/): Mathematical formulas, worked examples, and SQL/PHP/Java code snippets.
 - [Attendance Percentage Kaise Nikale](https://www.attendancecalculators.online/attendance-percentage-kaise-nikale/): Bilingual Hinglish/English attendance calculator and guide.
 
-## Key Guides & Sitemaps
+## Key Guides, Trust & Sitemaps
 - [Blog Guides Hub](https://www.attendancecalculators.online/blog/): 22+ in-depth attendance guides covering 75% rules, university policies, Excel, and HR.
-- [Formula Methodology](https://www.attendancecalculators.online/methodology/): Exact rounding logic (ceil for required classes, floor for safe bunks).
+- [About AttendancePulse](https://www.attendancecalculators.online/about/): Created and maintained by Numan Shah.
+- [Formula Methodology](https://www.attendancecalculators.online/methodology/): Exact rounding logic (Math.ceil for required classes, Math.floor for safe bunks).
+- [Privacy Policy](https://www.attendancecalculators.online/privacy-policy/) | [Terms of Service](https://www.attendancecalculators.online/terms/) | [Disclaimer](https://www.attendancecalculators.online/disclaimer/)
 - [Write For Us](https://www.attendancecalculators.online/write-for-us/): Guest contributor guidelines (editorial email: mnumanbodla786@gmail.com).
 - [HTML Sitemap](https://www.attendancecalculators.online/sitemap/) | [XML Sitemap](https://www.attendancecalculators.online/sitemap.xml)

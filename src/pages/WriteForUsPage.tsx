@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, PenLine, CheckCircle2, Copy, Check, Send } from 'lucide-react';
+import { Mail, PenLine, CheckCircle2, Copy, Check, Send, UserCheck } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { usePageHead } from '../components/SchemaHead';
 
@@ -14,8 +14,11 @@ export const WriteForUsPage: React.FC = () => {
     () => [
       {
         '@type': 'WebPage',
-        name: 'Write For Us — Contribute to AttendancePulse',
+        name: 'Write For Us — AttendancePulse Contributor Guidelines',
         url: `${SITE_CONFIG.domain}/write-for-us/`,
+        datePublished: '2026-12-01',
+        dateModified: '2026-12-24',
+        author: { '@id': `${SITE_CONFIG.domain}/#founder` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -29,8 +32,8 @@ export const WriteForUsPage: React.FC = () => {
   );
 
   usePageHead({
-    title: 'Write For Us — Contribute Academic, Excel & HR Guides | AttendancePulse',
-    description: `Submit guest articles on college attendance rules, CBSE/ICSE school policies, Excel/Google Sheets formulas, or HR payroll operations. Contact ${SITE_CONFIG.editorialEmail}.`,
+    title: 'Write For Us — Contribute Guides | AttendancePulse',
+    description: `Submit guest articles on college attendance rules, CBSE/ICSE school registers, Excel formulas, or HR payroll operations. Pitch ${SITE_CONFIG.editorialEmail}.`,
     canonicalPath: '/write-for-us/',
     jsonLdGraph,
   });
@@ -38,7 +41,7 @@ export const WriteForUsPage: React.FC = () => {
   const mailtoHref = `mailto:${SITE_CONFIG.editorialEmail}?subject=${encodeURIComponent(
     `[Write For Us Pitch] ${topic}`
   )}&body=${encodeURIComponent(
-    `Hi Numan & Editorial Team,\n\nName: ${name || '[Your Name]'}\nProposed Topic: ${topic}\n\nArticle Outline:\n${
+    `Hi Numan Shah & Editorial Team,\n\nName: ${name || '[Your Name]'}\nProposed Topic: ${topic}\n\nArticle Outline:\n${
       outline || '- Target Audience:\n- Key Takeaways:\n- Worked Example / Formula:'
     }\n\nThanks!`
   )}`;
@@ -77,14 +80,22 @@ export const WriteForUsPage: React.FC = () => {
               <h1>Write For Us — Share Practical Attendance, Excel &amp; HR Guides</h1>
               <p className="hero-subtitle">
                 Are you a student mentor, professor, spreadsheet specialist, or HR/payroll lead?
-                Publish high-clarity guides alongside our interactive calculators and reach thousands
-                of daily learners.
+                Publish high-clarity guides alongside our interactive calculators and reach learners
+                worldwide.
               </p>
+
+              <div className="eeat-bar" style={{ marginTop: 12 }}>
+                <span className="eeat-pill">
+                  <UserCheck size={14} color="#0B5D51" />
+                  Managing Editor: {SITE_CONFIG.authorName}
+                </span>
+                <span className="eeat-pill">Updated: 2026-12-24</span>
+              </div>
 
               <div
                 className="ui-card"
                 style={{
-                  marginTop: 18,
+                  marginTop: 16,
                   borderColor: 'var(--brand-emerald)',
                   background: '#FFFFFF',
                 }}
@@ -161,13 +172,19 @@ export const WriteForUsPage: React.FC = () => {
             </div>
 
             <div className="ui-card">
-              <h2>Editorial &amp; Quality Standards</h2>
+              <h2>Editorial &amp; Quality Review Process</h2>
+              <p style={{ color: 'var(--text-body)', marginTop: 0 }}>
+                Every guest submission is reviewed personally by {SITE_CONFIG.authorName} against our{' '}
+                <Link to="/methodology/">Formula &amp; Rounding Methodology</Link> to ensure worked
+                numerical examples, rounding rules (<code>Math.ceil</code> / <code>Math.floor</code>),
+                and institutional citations are 100% accurate prior to publication.
+              </p>
               <div style={{ display: 'grid', gap: 10 }}>
                 {[
                   '100% original, human-verified explanations with concrete worked numerical examples.',
                   'Clear Answer-First summary (40–60 words) at the top of every article.',
                   'Accurate policy citations (official university circulars, CBSE/AICTE rules, or tested formulas).',
-                  'No promotional fluff, affiliate spam, or unverified claims.',
+                  'No promotional fluff, affiliate spam, or unverified claims; author byline and bio included.',
                 ].map((rule) => (
                   <div key={rule} style={{ display: 'flex', gap: 10, alignItems: 'start' }}>
                     <CheckCircle2 size={18} color="#059669" style={{ flexShrink: 0, marginTop: 3 }} />
@@ -239,6 +256,9 @@ export const WriteForUsPage: React.FC = () => {
             </Link>
             <Link to="/methodology/" className="btn btn-outline btn-sm">
               Read Formula Methodology
+            </Link>
+            <Link to="/terms/" className="btn btn-outline btn-sm">
+              Terms of Service
             </Link>
             <Link to="/sitemap/" className="btn btn-outline btn-sm">
               HTML &amp; XML Sitemap

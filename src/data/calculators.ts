@@ -44,6 +44,7 @@ export interface CalculatorPageSpec {
   defaultTotal: number;
   metaTitle: string;
   metaDescription: string;
+  dateModified?: string;
   h1: string;
   heroSubtitle: string;
   primaryKeyword: string;
@@ -89,9 +90,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 38,
     defaultTotal: 48,
-    metaTitle: 'Attendance Calculator Online — Check Percentage, 75% Target & Safe Bunks',
+    metaTitle: 'Attendance Calculator Online — 75% Target & Bunk Planner',
     metaDescription:
-      'Free online attendance calculator for school, college, universities, Excel sheets, and HR payroll. Calculate attendance percentage, 75% recovery classes, and safe bunks in under 5ms.',
+      'Free online attendance calculator for schools, colleges, Excel, and HR payroll. Check attendance %, 75% recovery classes, and safe bunks fast.',
+    dateModified: '2026-12-25',
     h1: 'Attendance Calculator — Instant Percentage, 75% Target & Safe Bunks',
     heroSubtitle:
       'Switch between Simple Percentage, 75% Rule, Safe Bunk Planner, and Monthly Calendar modes with zero-reload live results.',
@@ -193,9 +195,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 32,
     defaultTotal: 50,
-    metaTitle: '75% Attendance Calculator — Classes Needed, Recovery Plan & Day Chart',
+    metaTitle: '75% Attendance Calculator — Classes Needed & Day Chart',
     metaDescription:
-      'Use our 75% attendance calculator to find exact consecutive classes needed to reach 75% or safe classes you can miss. Includes 75% of X days converter.',
+      'Use our 75% attendance calculator to find exact consecutive classes needed to reach 75% or safe classes to skip, plus a 75% of X days converter.',
+    dateModified: '2026-12-24',
     h1: '75% Attendance Calculator — Check Classes Needed & Safe Margin',
     heroSubtitle:
       'Built for UGC, AICTE, CBSE, and university 75% rules with an instant "75% of X Days" converter.',
@@ -293,9 +296,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 46,
     defaultTotal: 52,
-    metaTitle: 'Class Bunk Calculator — How Many Classes Can I Skip Safely?',
+    metaTitle: 'Class Bunk Calculator — Check Safe Classes You Can Skip',
     metaDescription:
-      'Interactive class bunk calculator with live "Skip X Classes" simulator. See how many lectures you can bunk safely without dropping below 75% or 80%.',
+      'Interactive class bunk calculator with a live Skip X Classes slider. See how many lectures you can skip safely without dropping below 75% or 80%.',
+    dateModified: '2026-12-24',
     h1: 'Class Bunk Calculator — Check Safe Bunks & Skip Simulator',
     heroSubtitle:
       'Simulate skipping upcoming lectures with a live slider and see your updated percentage before you miss class.',
@@ -391,9 +395,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 19,
     defaultTotal: 22,
-    metaTitle: 'Monthly Attendance Calculator — Interactive Attendance Calendar & Half-Day Tracker',
+    metaTitle: 'Monthly Attendance Calculator — Calendar & Half-Day Tool',
     metaDescription:
-      'Click dates on our interactive monthly attendance calendar to mark Present, Absent, Half-Day (0.5), or Holiday and get instant monthly attendance %.',
+      'Click dates on our interactive monthly attendance calendar to mark Present, Absent, Half-Day (0.5), or Holiday and get instant monthly percentage.',
+    dateModified: '2026-12-23',
     h1: 'Monthly Attendance Calculator — Interactive Attendance Calendar',
     heroSubtitle:
       'Tap any calendar day to cycle Present (P), Half-Day (0.5), Absent (A), or Holiday/Off and compute your monthly percentage.',
@@ -487,9 +492,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 156,
     defaultTotal: 190,
-    metaTitle: 'Student & Class Attendance Calculator — Register Average & Net Attendance Ratio',
+    metaTitle: 'Student & Class Attendance Calculator — Register & NAR',
     metaDescription:
-      'Dual-tab student and class attendance calculator: compute single student term %, Whole Class Register Average (Average No. on Roll), and Net Attendance Ratio (Class 10).',
+      'Dual-tab student and class attendance calculator: compute term %, Whole Class Register Average on Roll, and Net Attendance Ratio (Class 10).',
+    dateModified: '2026-12-22',
     h1: 'Student & Class Attendance Calculator — Register Average & NAR',
     heroSubtitle:
       'Switch between Single Student Term %, Whole Class Register Average (Average No. on Roll), and Class 10 Net Attendance Ratio.',
@@ -583,9 +589,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 80,
     defaultAttended: 38,
     defaultTotal: 45,
-    metaTitle: 'Saveetha Attendance Calculator — 80% Rule, Subject Slots & Condonation',
+    metaTitle: 'Saveetha Attendance Calculator — 80% Slot & OD Tracker',
     metaDescription:
-      'Dedicated Saveetha attendance calculator (SIMATS / SEC) with preset 80% threshold, 75% condonation toggle, subject-wise slots, and OD/Medical Leave calculator.',
+      'Saveetha attendance calculator (SIMATS/SEC) with preset 80% rule, 75% condonation toggle, subject-wise slots, and OD/Medical Leave adjuster.',
+    dateModified: '2026-12-23',
     h1: 'Saveetha Attendance Calculator — 80% Threshold & Slot Tracker',
     heroSubtitle:
       'Preset to Saveetha University (SIMATS/SEC) 80% minimum rule with multi-subject slot rows, OD/Medical toggle, and 75% condonation mode.',
@@ -673,9 +680,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 34,
     defaultTotal: 42,
-    metaTitle: 'SRM Attendance Calculator — Subject-Wise Margin & 75% ERP Tracker',
+    metaTitle: 'SRM Attendance Calculator — Subject 75% Margin Checker',
     metaDescription:
-      'SRMIST attendance calculator with subject-wise rows for hours conducted, hours attended, and instant 75% margin/required hours.',
+      'SRMIST attendance calculator with subject-wise rows for hours conducted, hours attended, and instant 75% Academia margin or required hours.',
+    dateModified: '2026-12-23',
     h1: 'SRM Attendance Calculator — Subject-Wise 75% Margin Checker',
     heroSubtitle:
       'Track every SRMIST subject (Theory + Lab) with instant Margin (+) or Required (-) hours just like the Academia ERP.',
@@ -761,9 +769,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 28,
     defaultTotal: 36,
-    metaTitle: 'VIT Attendance Calculator — FFCS Theory vs 2-Hour Lab Forecast',
+    metaTitle: 'VIT Attendance Calculator — FFCS Theory & Lab Forecast',
     metaDescription:
       'VIT Vellore & Chennai FFCS attendance calculator. Separate Theory (1-hr) & Lab (2-hr) slots, upcoming class forecast, and 75% CAT/FAT eligibility.',
+    dateModified: '2026-12-22',
     h1: 'VIT Attendance Calculator — FFCS Theory & Lab Slot Tracker',
     heroSubtitle:
       'Built for VIT Vellore, Chennai, AP & Bhopal FFCS: forecast upcoming 1-hour theory classes and 2-hour lab slots against the 75% FAT/CAT rule.',
@@ -849,9 +858,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 85,
     defaultAttended: 44,
     defaultTotal: 52,
-    metaTitle: 'KL University Attendance Calculator — 85% Rule & L-T-P-S Weightage',
+    metaTitle: 'KL University Attendance Calculator — 85% L-T-P-S Tool',
     metaDescription:
-      'KL University (KLU) 85% attendance calculator with Lecture-Tutorial-Practical-Skill (L-T-P-S) weighted components and 75%–84% condonation check.',
+      'KL University (KLU) 85% attendance calculator with Lecture-Tutorial-Practical-Skill (L-T-P-S) components and 75%–84% condonation check.',
+    dateModified: '2026-12-22',
     h1: 'KL University Attendance Calculator — 85% Norm & L-T-P-S Tool',
     heroSubtitle:
       'Preset to KLU’s strict 85% attendance requirement with Lecture (L), Tutorial (T), Practical (P), and Skill (S) component inputs plus 75–84% condonation alerts.',
@@ -936,9 +946,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 36,
     defaultTotal: 48,
-    metaTitle: 'LPU Attendance Calculator — 75% UMS, Duty Leave & Bonus Marks',
+    metaTitle: 'LPU Attendance Calculator — 75% UMS & Duty Leave Tool',
     metaDescription:
-      'Lovely Professional University (LPU) UMS attendance calculator with 75% aggregate + Duty Leave (DL) and Medical Leave impact calculator.',
+      'Lovely Professional University (LPU) UMS attendance calculator with 75% aggregate, Duty Leave (DL), and Medical Leave impact adjustments.',
+    dateModified: '2026-12-21',
     h1: 'LPU Attendance Calculator — UMS 75% & Duty Leave Tracker',
     heroSubtitle:
       'Calculate LPU UMS aggregate and course-wise attendance including approved Duty Leaves (DL) and Medical Leave adjustments.',
@@ -1022,9 +1033,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 40,
     defaultTotal: 52,
-    metaTitle: 'University Attendance Calculators Hub — VTU, JNTUH, Anna, AKTU, DU & More',
+    metaTitle: 'University Attendance Calculators — VTU, JNTUH, Anna, DU',
     metaDescription:
-      'Preset university attendance calculator for VTU (85%/75%), JNTUH (75%), Anna University (75%), AKTU (75%), DU (66.67%), Amity (75%), B.Ed (80%), and TS SBTET.',
+      'Preset university attendance calculator for VTU (85%), JNTUH (75%), Anna Univ (75%), AKTU (75%), DU (66.67%), Amity (75%), B.Ed (80%), and SBTET.',
+    dateModified: '2026-12-24',
     h1: 'University Attendance Calculators — Presets for VTU, JNTUH, Anna, AKTU & DU',
     heroSubtitle:
       'Select your university from the dropdown to dynamically load its official minimum threshold, condonation range, and safe bunk math.',
@@ -1116,9 +1128,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 22,
     defaultTotal: 25,
-    metaTitle: 'Excel Attendance Formula Generator — COUNTIF, Half-Day (0.5) & Google Sheets',
+    metaTitle: 'Excel Attendance Formula Generator — COUNTIF & Sheets',
     metaDescription:
-      'Interactive Excel & Google Sheets attendance formula generator. Customize P/A/H/L markers, date ranges, and 1-click copy COUNTIF, Half-Day, and Overtime formulas.',
+      'Interactive Excel & Google Sheets attendance formula builder. Customize P/A/H/WO codes and 1-click copy COUNTIF, Half-Day (0.5), and Overtime formulas.',
+    dateModified: '2026-12-23',
     h1: 'Excel & Google Sheets Attendance Formula Generator',
     heroSubtitle:
       'Select your cell range, attendance markers (P/A/H/WO), and platform to generate ready-to-paste COUNTIF, Half-Day, and Time-Overtime formulas.',
@@ -1207,9 +1220,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 95,
     defaultAttended: 24,
     defaultTotal: 26,
-    metaTitle: 'Employee HR Attendance Calculator — 21-to-20 Payroll, Salary & BPO Shrinkage',
+    metaTitle: 'HR Attendance Calculator — 21-20 Payroll & BPO Shrinkage',
     metaDescription:
-      'Calculate employee biometric attendance, 21-to-20 payroll cycle salary proration, 28-day/hourly overtime, and BPO attendance shrinkage percentage.',
+      'Calculate employee biometric attendance, 21-to-20 payroll salary proration, 28-day/hourly overtime, and BPO attendance shrinkage percentage.',
+    dateModified: '2026-12-22',
     h1: 'Employee HR Attendance Calculator — Payroll, 21–20 Cycle & BPO Shrinkage',
     heroSubtitle:
       'Switch between Salary Proration by Present Days, 21st–20th Payroll Cycle, BPO Attendance Shrinkage %, and 28-Day / Hourly Overtime.',
@@ -1303,9 +1317,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 36,
     defaultTotal: 45,
-    metaTitle: 'Attendance Percentage Formula — Live Step-by-Step Solver & Code (SQL/PHP/Java)',
+    metaTitle: 'Attendance Percentage Formula — Live Solver & SQL/Java',
     metaDescription:
-      'Interactive step-by-step attendance percentage formula solver showing live substituted numbers, all 5 core equations, worked examples, and SQL/PHP/Java code.',
+      'Interactive step-by-step attendance percentage formula solver with live substituted numbers, all 5 core equations, worked examples, and SQL/PHP/Java code.',
+    dateModified: '2026-12-21',
     h1: 'Attendance Percentage Formula — Live Step-by-Step Solver & Code',
     heroSubtitle:
       'Watch your numbers plug directly into the equation (A ÷ T) × 100, recovery formula, safe bunk equation, and SQL/PHP/Java code blocks.',
@@ -1393,9 +1408,10 @@ export const CALCULATOR_PAGES: CalculatorPageSpec[] = [
     defaultTarget: 75,
     defaultAttended: 40,
     defaultTotal: 50,
-    metaTitle: 'Attendance Percentage Kaise Nikale — Simple Hindi/Hinglish Calculator & Guide',
+    metaTitle: 'Attendance Percentage Kaise Nikale — Free Hinglish Tool',
     metaDescription:
-      'Attendance percentage kaise nikale? Is simple Hinglish aur Hindi/English calculator mein Kul Din aur Present Din daal kar turant 75% aur safe chhutti check karein.',
+      'Live bilingual Hinglish & English attendance calculator: Kul Din aur Present Din daal kar turant apni attendance percentage aur 75% rule check karein.',
+    dateModified: '2026-12-24',
     h1: 'Attendance Percentage Kaise Nikale — Bilingual Hinglish Calculator',
     heroSubtitle:
       'Switch easily between Hinglish ("Present Din / Kul Din") and English labels to check your percentage and 75% rule in seconds.',

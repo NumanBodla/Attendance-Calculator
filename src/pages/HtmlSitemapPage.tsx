@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { FileCode2, Calculator, BookOpen, ShieldCheck } from 'lucide-react';
 import { CALCULATOR_PAGES } from '../data/calculators';
-import { BLOG_POSTS } from '../data/blogs';
+import { BLOG_META } from '../data/blogMeta';
 import { SITE_CONFIG, TRUST_PAGES } from '../data/siteConfig';
 import { usePageHead } from '../components/SchemaHead';
 
@@ -13,6 +13,8 @@ export const HtmlSitemapPage: React.FC = () => {
         '@type': 'WebPage',
         name: 'HTML Sitemap — All Attendance Calculators & Guides',
         url: `${SITE_CONFIG.domain}/sitemap/`,
+        datePublished: '2026-12-01',
+        dateModified: '2026-12-25',
       },
       {
         '@type': 'BreadcrumbList',
@@ -26,9 +28,9 @@ export const HtmlSitemapPage: React.FC = () => {
   );
 
   usePageHead({
-    title: 'HTML Sitemap — All Attendance Calculators, Guides & XML Sitemaps',
+    title: 'HTML Sitemap — All Calculators, Guides & XML Sitemaps',
     description:
-      'Complete crawlable HTML sitemap linking to all 15 attendance calculators, 22+ SEO guides, trust pages, Write For Us, and XML Sitemap Index.',
+      'Complete crawlable HTML sitemap linking to all 15 attendance calculators, 22+ SEO guides, trust pages, Write For Us, Terms, and XML Sitemaps.',
     canonicalPath: '/sitemap/',
     jsonLdGraph,
   });
@@ -127,7 +129,7 @@ export const HtmlSitemapPage: React.FC = () => {
                 ))}
               </ul>
 
-              <h3 style={{ marginTop: 22 }}>Trust, Contributor &amp; Info Pages</h3>
+              <h3 style={{ marginTop: 22 }}>Trust, Contributor &amp; Legal Pages</h3>
               <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 8 }}>
                 {TRUST_PAGES.map((t) => (
                   <li key={t.to}>
@@ -160,7 +162,7 @@ export const HtmlSitemapPage: React.FC = () => {
             <div className="ui-card">
               <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--brand-primary)', marginBottom: 10 }}>
                 <BookOpen size={19} />
-                <h2 style={{ margin: 0, fontSize: '1.22rem' }}>Blog Guides ({BLOG_POSTS.length})</h2>
+                <h2 style={{ margin: 0, fontSize: '1.22rem' }}>Blog Guides ({BLOG_META.length})</h2>
               </div>
               <ul style={{ paddingLeft: 18, margin: 0, display: 'grid', gap: 8 }}>
                 <li>
@@ -168,7 +170,7 @@ export const HtmlSitemapPage: React.FC = () => {
                     Blog Hub &amp; Category Filters
                   </Link>
                 </li>
-                {BLOG_POSTS.map((b) => (
+                {BLOG_META.map((b) => (
                   <li key={b.slug}>
                     <Link to={b.slug}>{b.title}</Link>
                   </li>

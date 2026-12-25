@@ -13,7 +13,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { CalculatorPageSpec, CALCULATOR_MAP, CALCULATOR_PAGES } from '../data/calculators';
-import { BLOG_MAP } from '../data/blogs';
+import { BLOG_META_MAP } from '../data/blogMeta';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { HeroCalculatorWidget } from '../components/HeroCalculatorWidget';
 import { usePageHead } from '../components/SchemaHead';
@@ -30,6 +30,10 @@ export function buildCalculatorJsonLd(spec: CalculatorPageSpec): Record<string, 
       applicationCategory: 'EducationalApplication',
       operatingSystem: 'All',
       browserRequirements: 'Requires JavaScript',
+      datePublished: '2026-12-01',
+      dateModified: spec.dateModified || SITE_CONFIG.lastUpdated,
+      author: { '@id': `${SITE_CONFIG.domain}/#founder` },
+      publisher: { '@id': `${SITE_CONFIG.domain}/#organization` },
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       featureList: spec.benefits.map((b) => b.title),
     },
@@ -88,7 +92,7 @@ export const CalculatorLandingPage: React.FC<{ spec: CalculatorPageSpec }> = ({ 
   const relatedCalcItems = spec.relatedCalculators
     .map((slug) => CALCULATOR_MAP[slug])
     .filter(Boolean);
-  const relatedBlogItems = spec.relatedBlogs.map((slug) => BLOG_MAP[slug]).filter(Boolean);
+  const relatedBlogItems = spec.relatedBlogs.map((slug) => BLOG_META_MAP[slug]).filter(Boolean);
 
   return (
     <main>
@@ -125,7 +129,7 @@ export const CalculatorLandingPage: React.FC<{ spec: CalculatorPageSpec }> = ({ 
               <CheckCircle2 size={14} color="#059669" />
               Reviewed by {SITE_CONFIG.authorName}
             </span>
-            <span className="eeat-pill">Last Updated: {SITE_CONFIG.lastUpdated}</span>
+            <span className="eeat-pill">Last Updated: {spec.dateModified || SITE_CONFIG.lastUpdated}</span>
             <Link to="/methodology/" className="eeat-pill" style={{ textDecoration: 'none' }}>
               Verify Formula Methodology →
             </Link>
@@ -469,7 +473,7 @@ export const CalculatorLandingPage: React.FC<{ spec: CalculatorPageSpec }> = ({ 
             ))}
           </div>
 
-          {/* On Homepage Hub: link to all 14 spoke calculators for crawl depth <= 2 */}
+          {/* On Homepage Hub: link to all 15 calculators for crawl depth <= 2 */}
           {spec.slug === '/' && (
             <div className="ui-card" style={{ marginTop: 28 }}>
               <h3>All 15 Specialized Attendance Calculators Directory</h3>
@@ -481,7 +485,7 @@ export const CalculatorLandingPage: React.FC<{ spec: CalculatorPageSpec }> = ({ 
                   marginTop: 12,
                 }}
               >
-                {CALCULATOR_PAGES.filter((c) => c.slug !== '/').map((spoke) => (
+                {CALCULATOR_PAGES.map((spoke) => (
                   <Link
                     key={spoke.slug}
                     to={spoke.slug}
@@ -494,7 +498,7 @@ export const CalculatorLandingPage: React.FC<{ spec: CalculatorPageSpec }> = ({ 
                       textDecoration: 'none',
                     }}
                   >
-                    {spoke.shortName} →
+                    {spoke.slug === '/' ? 'Main Attendance Calculator (Home)' : spoke.shortName} →
                   </Link>
                 ))}
               </div>

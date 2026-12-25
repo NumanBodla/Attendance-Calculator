@@ -1,15 +1,18 @@
 import React, { useEffect } from 'react';
-import { Route, Routes, useLocation, Link } from 'react-router-dom';
+import { Route, Routes, useLocation } from 'react-router-dom';
 import { CALCULATOR_PAGES } from './data/calculators';
-import { BLOG_POSTS } from './data/blogs';
+import { BLOG_META } from './data/blogMeta';
 import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { CalculatorLandingPage } from './pages/CalculatorLandingPage';
-import { BlogHubPage } from './pages/BlogHubPage';
-import { BlogPostPage } from './pages/BlogPostPage';
-import { WriteForUsPage } from './pages/WriteForUsPage';
-import { HtmlSitemapPage } from './pages/HtmlSitemapPage';
-import { TrustPage } from './pages/TrustPages';
+import { BlogPostRoute } from './pages/BlogPostRoute';
+import {
+  LazyBlogHubRoute,
+  LazyWriteForUsRoute,
+  LazySitemapRoute,
+  LazyTrustRoute,
+  LazyNotFoundRoute,
+} from './pages/LazySecondaryRoutes';
 
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
@@ -18,26 +21,6 @@ const ScrollToTop: React.FC = () => {
   }, [pathname]);
   return null;
 };
-
-const NotFoundPage: React.FC = () => (
-  <main className="hero-section pattern-graph-hero" style={{ padding: '72px 0' }}>
-    <div className="container" style={{ maxWidth: 680, textAlign: 'center' }}>
-      <h1>Page Not Found</h1>
-      <p className="hero-subtitle" style={{ margin: '10px auto 24px' }}>
-        The page you requested could not be found. Jump back to our Attendance Calculator or explore
-        all tools via the HTML Sitemap.
-      </p>
-      <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: 12 }}>
-        <Link to="/" className="btn btn-primary">
-          Attendance Calculator Home
-        </Link>
-        <Link to="/sitemap/" className="btn btn-outline">
-          HTML Sitemap
-        </Link>
-      </div>
-    </div>
-  </main>
-);
 
 export const App: React.FC = () => {
   return (
@@ -52,25 +35,26 @@ export const App: React.FC = () => {
             element={<CalculatorLandingPage spec={calc} />}
           />
         ))}
-        <Route path="/blog/" element={<BlogHubPage />} />
-        <Route path="/blog" element={<BlogHubPage />} />
-        {BLOG_POSTS.map((post) => (
+        <Route path="/blog/" element={<LazyBlogHubRoute />} />
+        <Route path="/blog" element={<LazyBlogHubRoute />} />
+        {BLOG_META.map((post) => (
           <Route
             key={post.slug}
             path={post.slug}
-            element={<BlogPostPage post={post} />}
+            element={<BlogPostRoute slug={post.slug} />}
           />
         ))}
-        <Route path="/write-for-us/" element={<WriteForUsPage />} />
-        <Route path="/write-for-us" element={<WriteForUsPage />} />
-        <Route path="/sitemap/" element={<HtmlSitemapPage />} />
-        <Route path="/sitemap" element={<HtmlSitemapPage />} />
-        <Route path="/about/" element={<TrustPage kind="about" />} />
-        <Route path="/methodology/" element={<TrustPage kind="methodology" />} />
-        <Route path="/contact/" element={<TrustPage kind="contact" />} />
-        <Route path="/privacy-policy/" element={<TrustPage kind="privacy" />} />
-        <Route path="/disclaimer/" element={<TrustPage kind="disclaimer" />} />
-        <Route path="*" element={<NotFoundPage />} />
+        <Route path="/write-for-us/" element={<LazyWriteForUsRoute />} />
+        <Route path="/write-for-us" element={<LazyWriteForUsRoute />} />
+        <Route path="/sitemap/" element={<LazySitemapRoute />} />
+        <Route path="/sitemap" element={<LazySitemapRoute />} />
+        <Route path="/about/" element={<LazyTrustRoute kind="about" />} />
+        <Route path="/methodology/" element={<LazyTrustRoute kind="methodology" />} />
+        <Route path="/contact/" element={<LazyTrustRoute kind="contact" />} />
+        <Route path="/privacy-policy/" element={<LazyTrustRoute kind="privacy" />} />
+        <Route path="/terms/" element={<LazyTrustRoute kind="terms" />} />
+        <Route path="/disclaimer/" element={<LazyTrustRoute kind="disclaimer" />} />
+        <Route path="*" element={<LazyNotFoundRoute />} />
       </Routes>
       <SiteFooter />
     </>

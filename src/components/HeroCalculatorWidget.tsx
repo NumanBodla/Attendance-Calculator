@@ -126,15 +126,25 @@ export const HeroCalculatorWidget: React.FC<{ spec: CalculatorPageSpec }> = ({ s
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [pwaInstalledHint, setPwaInstalledHint] = useState<string>('');
 
-  // Load saved state on client
+  // Load saved state on client (skip stale invalid inputs)
   useEffect(() => {
     try {
       const raw = localStorage.getItem(storageKey);
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (typeof parsed.attended === 'number') setAttended(parsed.attended);
-        if (typeof parsed.total === 'number') setTotal(parsed.total);
-        if (typeof parsed.target === 'number') setTarget(parsed.target);
+        if (
+          typeof parsed.attended === 'number' &&
+          typeof parsed.total === 'number' &&
+          parsed.total > 0 &&
+          parsed.attended >= 0 &&
+          parsed.attended <= parsed.total
+        ) {
+          setAttended(parsed.attended);
+          setTotal(parsed.total);
+        }
+        if (typeof parsed.target === 'number' && parsed.target >= 1 && parsed.target <= 100) {
+          setTarget(parsed.target);
+        }
         if (Array.isArray(parsed.subjects) && parsed.subjects.length > 0) setSubjects(parsed.subjects);
       }
     } catch {
@@ -142,8 +152,9 @@ export const HeroCalculatorWidget: React.FC<{ spec: CalculatorPageSpec }> = ({ s
     }
   }, [storageKey]);
 
-  // Persist recent inputs locally
+  // Persist only valid inputs locally so invalid errors never greet returning visitors
   useEffect(() => {
+    if (total <= 0 || attended < 0 || attended > total) return;
     try {
       localStorage.setItem(storageKey, JSON.stringify({ attended, total, target, subjects }));
     } catch {
@@ -1382,9 +1393,14 @@ export const HeroCalculatorWidget: React.FC<{ spec: CalculatorPageSpec }> = ({ s
               aria-live="polite"
             >
               {!result.valid ? (
-                <div style={{ display: 'flex', alignItems: 'center', gap: 10, color: 'var(--status-danger)', fontWeight: 700 }}>
-                  <XCircle size={22} />
-                  <span>{result.error}</span>
+                <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 10, width: '100%' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 10, color: 'var(--status-danger)', fontWeight: 700 }}>
+                    <XCircle size={22} style={{ flexShrink: 0 }} />
+                    <span>{result.error}</span>
+                  </div>
+                  <button type="button" className="btn btn-outline btn-sm" onClick={handleReset}>
+                    <RotateCcw size={14} /> Fix &amp; Reset
+                  </button>
                 </div>
               ) : (
                 <>
@@ -1440,7 +1456,7 @@ export const HeroCalculatorWidget: React.FC<{ spec: CalculatorPageSpec }> = ({ s
       {/* RIGHT PANEL: LIVE SVG GAUGE + TRANSPARENT HERO ILLUSTRATION */}
       <div className="hero-visual-panel animate-in">
         <LiveDonutGauge
-          percentage={result.valid ? result.percentage : 0}
+          percentage={result.valid ? result.percentage : null}
           target={effectiveTarget}
           status={result.status}
           label={spec.shortName}

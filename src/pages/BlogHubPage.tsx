@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BookOpen, ArrowRight, PenLine } from 'lucide-react';
-import { BLOG_CATEGORIES, BLOG_POSTS, BlogCategory } from '../data/blogs';
+import { BLOG_CATEGORIES, BLOG_META, BlogCategory } from '../data/blogMeta';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { usePageHead } from '../components/SchemaHead';
 
@@ -27,17 +27,17 @@ export const BlogHubPage: React.FC = () => {
   );
 
   usePageHead({
-    title: 'Attendance Guides & Blog Hub — 22+ Rule, Excel & University Articles',
+    title: 'Attendance Guides & Blog — 22+ Rule & Excel Articles',
     description:
-      'Browse 22+ practical guides covering 75% attendance rules, safe bunk formulas, Saveetha/SRM/VIT/KLU/LPU policies, Excel COUNTIF formulas, and HR payroll.',
+      'Browse 22+ guides covering 75% attendance rules, safe bunk formulas, Saveetha, SRM, VIT, KLU, LPU policies, Excel COUNTIF formulas, and HR payroll.',
     canonicalPath: '/blog/',
     jsonLdGraph,
   });
 
   const filtered =
     selectedCat === 'All'
-      ? BLOG_POSTS
-      : BLOG_POSTS.filter((post) => post.category === selectedCat);
+      ? BLOG_META
+      : BLOG_META.filter((post) => post.category === selectedCat);
 
   return (
     <main>
@@ -66,7 +66,7 @@ export const BlogHubPage: React.FC = () => {
               className={`mode-pill ${selectedCat === 'All' ? 'active' : ''}`}
               onClick={() => setSelectedCat('All')}
             >
-              All ({BLOG_POSTS.length})
+              All ({BLOG_META.length})
             </button>
             {BLOG_CATEGORIES.map((cat) => (
               <button
@@ -105,7 +105,7 @@ export const BlogHubPage: React.FC = () => {
                     {post.title}
                   </h2>
                   <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-body)', flexGrow: 1 }}>
-                    {post.blufSummary.slice(0, 128)}...
+                    {post.excerpt}
                   </p>
                 </Link>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 10, borderTop: '1px solid var(--border-subtle)' }}>

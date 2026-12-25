@@ -2,8 +2,9 @@ export const SITE_CONFIG = {
   brandName: 'AttendancePulse',
   domain: 'https://www.attendancecalculators.online',
   editorialEmail: 'mnumanbodla786@gmail.com',
-  authorName: 'Numan Academic & Data Editorial Team',
-  lastUpdated: '2026-12-21',
+  authorName: 'Numan Shah',
+  authorRole: 'Founder & Lead Academic Data Editor',
+  lastUpdated: '2026-12-25',
   socialNote: 'Made with ❤️ by Numan',
 };
 
@@ -41,6 +42,7 @@ export const TRUST_PAGES = [
   { label: 'Methodology', to: '/methodology/' },
   { label: 'Contact', to: '/contact/' },
   { label: 'Privacy Policy', to: '/privacy-policy/' },
+  { label: 'Terms of Service', to: '/terms/' },
   { label: 'Disclaimer', to: '/disclaimer/' },
   { label: 'HTML Sitemap', to: '/sitemap/' },
 ];
