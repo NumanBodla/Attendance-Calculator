@@ -206,7 +206,12 @@ async function run() {
     });
     const finalHead = preloads.length > 0 ? `${head}\n${preloads.join('\n')}` : head;
 
-    const outHtml = cleanTemplate
+    const routeTemplate =
+      route === '/'
+        ? cleanTemplate
+        : cleanTemplate.replace(/<meta\s+name="google-site-verification"[\s\S]*?\/>\s*/i, '');
+
+    const outHtml = routeTemplate
       .replace('<!--app-head-->', finalHead)
       .replace('<!--app-html-->', cleanHtml);
 

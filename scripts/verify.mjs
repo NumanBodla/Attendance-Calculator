@@ -44,6 +44,18 @@ for (const file of files) {
     console.error(`[FAIL] ${rel}: missing footer Write For Us or HTML Sitemap link`);
     errors++;
   }
+
+  const gtmCount = (html.match(/GTM-KKDN2Z54/g) || []).length;
+  if (gtmCount !== 1) {
+    console.error(`[FAIL] ${rel}: expected 1 GTM-KKDN2Z54 tag, found ${gtmCount}`);
+    errors++;
+  }
+}
+
+const homeHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8');
+if (!homeHtml.includes('cT_cB1QjXjJpXgEf9fWTtWe1LuS_2SrmOM5jdPVs02I')) {
+  console.error('[FAIL] Homepage index.html missing google-site-verification meta tag');
+  errors++;
 }
 
 const requiredFiles = [
