@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" fill="none">
+  <defs>
+    <filter id="fShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0B5D51" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <circle cx="105" cy="95" r="42" fill="#ECFDF5"/>
+  <circle cx="600" cy="295" r="48" fill="#FFF1EC"/>
+  <g filter="url(#fShadow)">
+    <rect x="65" y="45" width="570" height="290" rx="26" fill="#FFFFFF" stroke="#D1E7DF" stroke-width="2"/>
+    <!-- Top label -->
+    <rect x="95" y="72" width="176" height="28" rx="14" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="183" y="90" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" fill="#0B5D51">CORE EQUATION BOARD</text>
+    <!-- Numerator block -->
+    <rect x="108" y="128" width="180" height="68" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="198" y="158" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="20" fill="#0B5D51">Attended (A)</text>
+    <text x="198" y="180" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="14" fill="#059669">e.g. 42 classes</text>
+    <!-- Fraction bar -->
+    <rect x="98" y="210" width="200" height="6" rx="3" fill="#132A26"/>
+    <!-- Denominator block -->
+    <rect x="108" y="230" width="180" height="68" rx="16" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+    <text x="198" y="260" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="20" fill="#9A3412">Total Held (T)</text>
+    <text x="198" y="282" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="14" fill="#E85D3F">e.g. 50 classes</text>
+    <!-- Multiply sign -->
+    <circle cx="342" cy="213" r="24" fill="#FAF9F5" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="342" y="221" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="24" fill="#132A26">×</text>
+    <!-- 100 block -->
+    <rect x="386" y="175" width="90" height="76" rx="18" fill="#0B5D51"/>
+    <text x="431" y="222" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">100</text>
+    <!-- Equals -->
+    <text x="502" y="222" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="28" fill="#E85D3F">=</text>
+    <!-- Result Pill -->
+    <rect x="526" y="166" width="84" height="94" rx="20" fill="#E85D3F"/>
+    <text x="568" y="213" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">84%</text>
+    <text x="568" y="238" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="12" fill="#FFF7ED">Eligible</text>
+  </g>
+</svg>

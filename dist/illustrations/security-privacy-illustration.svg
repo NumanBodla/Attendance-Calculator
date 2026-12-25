@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" fill="none">
+  <defs>
+    <filter id="sShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0B5D51" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <g filter="url(#sShadow)">
+    <rect x="65" y="40" width="430" height="240" rx="26" fill="#FFFFFF" stroke="#D1E7DF" stroke-width="2"/>
+    <!-- Shield -->
+    <path d="M168 92L224 114V164C224 198 199 224 168 236C137 224 112 198 112 164V114L168 92Z" fill="#0B5D51"/>
+    <path d="M148 162L162 176L190 144" stroke="#A7F3D0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="256" y="132" font-family="Outfit, sans-serif" font-weight="800" font-size="22" fill="#132A26">100% Client-Side</text>
+    <text x="256" y="160" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="14" fill="#475569">All numbers stay in your</text>
+    <text x="256" y="180" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="14" fill="#475569">browser localStorage only.</text>
+    <rect x="256" y="202" width="194" height="34" rx="10" fill="#ECFDF5" stroke="#10B981"/>
+    <text x="353" y="224" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="12" fill="#065F46">Zero Server Storage</text>
+  </g>
+</svg>

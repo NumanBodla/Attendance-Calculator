@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" fill="none">
+  <defs>
+    <filter id="eShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0B5D51" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <g filter="url(#eShadow)">
+    <!-- Spreadsheet grid card -->
+    <rect x="45" y="48" width="400" height="304" rx="24" fill="#FFFFFF" stroke="#D1E7DF" stroke-width="2"/>
+    <rect x="45" y="48" width="400" height="52" rx="24" fill="#0B5D51"/>
+    <rect x="45" y="78" width="400" height="22" fill="#0B5D51"/>
+    <text x="72" y="80" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14" fill="#ECFDF5">=COUNTIF(B2:AF2,"P")</text>
+    <!-- Cells -->
+    <rect x="70" y="122" width="60" height="44" rx="10" fill="#D1FAE5"/><text x="100" y="150" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#065F46">P</text>
+    <rect x="142" y="122" width="60" height="44" rx="10" fill="#D1FAE5"/><text x="172" y="150" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#065F46">P</text>
+    <rect x="214" y="122" width="60" height="44" rx="10" fill="#FEF3C7"/><text x="244" y="150" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#B45309">H</text>
+    <rect x="286" y="122" width="60" height="44" rx="10" fill="#FEE2E2"/><text x="316" y="150" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#B91C1C">A</text>
+    <rect x="358" y="122" width="62" height="44" rx="10" fill="#ECFDF5" stroke="#10B981"/><text x="389" y="150" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14" fill="#0B5D51">83%</text>
+    <!-- Row 2 -->
+    <rect x="70" y="182" width="60" height="44" rx="10" fill="#D1FAE5"/><text x="100" y="210" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#065F46">P</text>
+    <rect x="142" y="182" width="60" height="44" rx="10" fill="#FEF3C7"/><text x="172" y="210" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#B45309">0.5</text>
+    <rect x="214" y="182" width="60" height="44" rx="10" fill="#D1FAE5"/><text x="244" y="210" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="18" fill="#065F46">P</text>
+    <rect x="286" y="182" width="60" height="44" rx="10" fill="#E2E8F0"/><text x="316" y="210" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="16" fill="#475569">WO</text>
+    <rect x="358" y="182" width="62" height="44" rx="10" fill="#ECFDF5" stroke="#10B981"/><text x="389" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="14" fill="#0B5D51">88%</text>
+    <rect x="70" y="250" width="350" height="72" rx="14" fill="#FAF9F5" stroke="#E2E8F0"/>
+    <text x="90" y="280" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="14" fill="#132A26">Half-Day &amp; Weekly-Off Formula Ready</text>
+    <text x="90" y="302" font-family="JetBrains Mono, monospace" font-weight="500" font-size="12" fill="#059669">0.5×H + 1×P ÷ COUNTA(<>WO)</text>
+    <!-- Biometric Payroll Clock Card -->
+    <rect x="470" y="72" width="245" height="256" rx="24" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2"/>
+    <circle cx="592" cy="166" r="56" fill="#FFF7ED" stroke="#E85D3F" stroke-width="6"/>
+    <path d="M592 136V166L614 180" stroke="#132A26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="505" y="242" width="174" height="30" rx="15" fill="#E85D3F"/>
+    <text x="592" y="262" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">21st → 20th Cycle</text>
+    <text x="592" y="298" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="13" fill="#475569">Salary &amp; Shrinkage Sync</text>
+  </g>
+</svg>

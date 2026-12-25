@@ -1,0 +1,17 @@
+{
+  "name": "AttendancePulse — Attendance Calculator",
+  "short_name": "AttendancePulse",
+  "description": "Fast, offline-capable attendance percentage calculator, 75% rule planner, bunk tracker, Excel formulas, and HR payroll tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#0B5D51",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

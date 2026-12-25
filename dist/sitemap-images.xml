@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://attendancepulse.org/</loc>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/hero-attendance-calculator-illustration.svg</image:loc>
+      <image:title>Interactive attendance calculator gauge showing 75% safe zone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/attendance-percentage-formula-diagram.svg</image:loc>
+      <image:title>Visual diagram of attendance percentage calculation formula</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/75-percent-attendance-safe-bunk-meter.svg</image:loc>
+      <image:title>75 percent attendance safe bunk and recovery meter illustration</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/attendance-calculator-use-cases-illustration.svg</image:loc>
+      <image:title>Attendance calculator use cases for students, teachers, and HR</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/university-attendance-calculator-illustration.svg</image:loc>
+      <image:title>University attendance rules and theory vs lab slot illustration</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/excel-attendance-formula-biometric-cycle.svg</image:loc>
+      <image:title>Excel COUNTIF attendance sheet and 21-20 biometric payroll cycle</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/attendance-calculator-faq-illustration.svg</image:loc>
+      <image:title>Frequently asked questions about calculating attendance percentage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/security-privacy-illustration.svg</image:loc>
+      <image:title>Client-side browser security and privacy shield illustration</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://attendancepulse.org/illustrations/blog-guide-illustration.svg</image:loc>
+      <image:title>Attendance percentage guide featured vector illustration</image:title>
+    </image:image>
+  </url>
+</urlset>

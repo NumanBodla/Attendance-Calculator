@@ -1,0 +1,29 @@
+{
+  "name": "attendance-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AttendancePulse — Interactive Attendance Calculator Suite, University Tools, Excel Formula Generator, HR Payroll & 22+ SEO/GEO Guides",
+  "scripts": {
+    "dev": "vite",
+    "build:client": "vite build --outDir dist",
+    "build:ssr": "vite build --ssr src/entry-server.tsx --outDir dist-ssr",
+    "build:ssg": "node scripts/ssg.mjs",
+    "build": "tsc --noEmit && npm run build:client && npm run build:ssr && npm run build:ssg",
+    "verify": "node scripts/verify.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
