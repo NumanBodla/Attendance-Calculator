@@ -78,7 +78,7 @@ function buildUrlSetXml(items, priority = '0.8') {
       (item) => `  <url>
     <loc>${escapeXml(`${SITE_URL}${item.slug}`)}</loc>
     <lastmod>${item.lastmod}</lastmod>
-    <priority>${item.slug === '/' ? '1.0' : priority}</priority>
+    <priority>${item.slug === '/' ? '1.0' : item.priority || priority}</priority>
   </url>`
     )
     .join('\n');
@@ -87,6 +87,15 @@ function buildUrlSetXml(items, priority = '0.8') {
 ${entries}
 </urlset>
 `;
+}
+
+function buildMainSitemapXml() {
+  const allUrls = [
+    ...CALCULATOR_META.map((c) => ({ slug: c.slug, lastmod: c.lastmod, priority: c.slug === '/' ? '1.0' : '0.9' })),
+    ...BLOG_META.map((b) => ({ slug: b.slug, lastmod: b.lastmod, priority: '0.8' })),
+    ...PAGE_META.map((p) => ({ slug: p.slug, lastmod: p.lastmod, priority: p.slug === '/blog/' ? '0.8' : '0.7' })),
+  ];
+  return buildUrlSetXml(allUrls);
 }
 
 function buildImageSitemapXml() {
@@ -129,29 +138,6 @@ function buildImageSitemapXml() {
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urlBlocks.join('\n')}
 </urlset>
-`;
-}
-
-function buildSitemapIndexXml() {
-  const maps = [
-    { name: 'sitemap-pages.xml', lastmod: '2026-12-25' },
-    { name: 'sitemap-calculators.xml', lastmod: '2026-12-25' },
-    { name: 'sitemap-blog.xml', lastmod: '2026-12-25' },
-    { name: 'sitemap-images.xml', lastmod: '2026-12-25' },
-  ];
-  const items = maps
-    .map(
-      (m) => `  <sitemap>
-    <loc>${escapeXml(`${SITE_URL}/${m.name}`)}</loc>
-    <lastmod>${m.lastmod}</lastmod>
-  </sitemap>`
-    )
-    .join('\n');
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${items}
-</sitemapindex>
 `;
 }
 
@@ -260,7 +246,7 @@ async function run() {
   }
 
   // Write XML Sitemaps & llms.txt
-  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), buildSitemapIndexXml(), 'utf-8');
+  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), buildMainSitemapXml(), 'utf-8');
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap-pages.xml'), buildUrlSetXml(PAGE_META, '0.7'), 'utf-8');
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap-calculators.xml'), buildUrlSetXml(CALCULATOR_META, '0.9'), 'utf-8');
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap-blog.xml'), buildUrlSetXml(BLOG_META, '0.8'), 'utf-8');

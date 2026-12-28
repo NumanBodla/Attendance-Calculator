@@ -184,6 +184,23 @@ for (const xmlFile of ['sitemap.xml', 'sitemap-pages.xml', 'sitemap-calculators.
     console.error(`[FAIL] ${xmlFile} still contains old placeholder domain`);
     errors++;
   }
+  if (/<!doctype\s+html|<html\b/i.test(txt)) {
+    console.error(`[FAIL] ${xmlFile} unexpectedly contains HTML`);
+    errors++;
+  }
+}
+
+const mainSitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf-8');
+const mainUrlCount = (mainSitemap.match(/<url>/g) || []).length;
+if (!mainSitemap.includes('<urlset') || mainUrlCount < 45) {
+  console.error(`[FAIL] dist/sitemap.xml must be a <urlset> with all public URLs (found ${mainUrlCount})`);
+  errors++;
+}
+
+const robotsTxt = fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf-8');
+if (!/^User-agent:\s*\*/m.test(robotsTxt) || !robotsTxt.includes(`Sitemap: ${REAL_DOMAIN}/sitemap.xml`)) {
+  console.error('[FAIL] dist/robots.txt missing expected User-agent or Sitemap directive');
+  errors++;
 }
 
 console.log(`Verified ${files.length} HTML files (${imgUrlCount} image sitemap URLs) and ${requiredFiles.length} assets.`);
